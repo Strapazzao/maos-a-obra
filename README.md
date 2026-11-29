@@ -39,3 +39,17 @@ uv run jupyter lab   # abre o Jupyter com o ambiente correto
 ```
 
 Os datasets baixados (em `data/`) e modelos treinados não são versionados no git.
+
+## Site de anotações
+
+Os resumos de cada capítulo são publicados com MkDocs em
+**https://strapazzao.github.io/maos-a-obra/** (deploy automático via GitHub Actions
+quando `docs/` muda).
+
+Para pré-visualizar localmente:
+
+```bash
+uv run --group docs mkdocs serve
+```
+
+As anotações ficam em `docs/capXX.md`; notebooks e experimentos, em `capXX_*/`.

@@ -1,0 +1,75 @@
+site_name: Mãos à Obra — Estudos de ML
+site_description: "Anotações e resumos do livro \"Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras & TensorFlow\" (Aurélien Géron)"
+site_url: https://strapazzao.github.io/maos-a-obra/
+repo_url: https://github.com/Strapazzao/maos-a-obra
+repo_name: Strapazzao/maos-a-obra
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Início: index.md
+  - Fundamentos:
+      - Cap. 1 — A visão geral do ML: cap01.md
+      - Cap. 2 — Projeto de ML de ponta a ponta: cap02.md
+      - Cap. 3 — Classificação: cap03.md
+      - Cap. 4 — Treinando modelos: cap04.md
+  - Modelos clássicos:
+      - Cap. 5 — SVMs: cap05.md
+      - Cap. 6 — Árvores de Decisão: cap06.md
+      - Cap. 7 — Ensembles e Random Forests: cap07.md
+      - Cap. 8 — Redução de Dimensionalidade: cap08.md
+      - Cap. 9 — Aprendizado Não Supervisionado: cap09.md
+  - Redes Neurais (Keras/TF):
+      - Cap. 10 — Introdução a RNs com Keras: cap10.md
+      - Cap. 11 — Treinando Redes Profundas: cap11.md
+      - Cap. 12 — Modelos Customizados: cap12.md
+      - Cap. 13 — Dados com TensorFlow: cap13.md
+      - Cap. 14 — Visão Computacional: cap14.md
+  - Sequências e Geração:
+      - Cap. 15 — Sequências com RNNs: cap15.md
+      - Cap. 16 — NLP com RNNs e Attention: cap16.md
+      - Cap. 17 — Autoencoders, GANs e Difusão: cap17.md
+      - Cap. 18 — Reinforcement Learning: cap18.md
+      - Cap. 19 — Treinamento e Deploy em Escala: cap19.md
