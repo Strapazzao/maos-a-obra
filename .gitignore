@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados e modelos (grandes, não versionar)
+data/
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Sistema / IDE
+.DS_Store
+.vscode/
+.idea/

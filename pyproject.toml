@@ -1,0 +1,17 @@
+[project]
+name = "maos-a-obra"
+version = "0.1.0"
+description = "Estudos do livro 'Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras & TensorFlow' (Aurélien Géron)"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "tensorflow",
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
