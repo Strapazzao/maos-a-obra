@@ -1,17 +1,15 @@
 # Capítulo — A visão geral do Machine Learning
 
-<div class="admonition todo inline end">
-<p class="admonition-title">Em andamento</p>
-<p>Anotações deste capítulo ainda não foram escritas.</p>
-</div>
+
 
 ## Conceitos-chave
 
-<!-- Escreva aqui o resumo com suas palavras -->
+
+
 
 ## Código de referência
 
-Notebook em `cap01_*/` no repositório.
+📓 [Notebook do capítulo]({{ nb() }})
 
 ## Exercícios
 

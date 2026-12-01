@@ -11,7 +11,7 @@
 
 ## Código de referência
 
-Notebook em `cap16_*/` no repositório.
+📓 [Notebook do capítulo]({{ nb() }})
 
 ## Exercícios
 

@@ -11,6 +11,8 @@ dependencies = [
     "tensorflow",
     "jupyter",
     "ipykernel",
+    "jupyterlab-lsp",
+    "python-lsp-server",
 ]
 
 [tool.uv]
@@ -19,4 +21,5 @@ package = false
 [dependency-groups]
 docs = [
     "mkdocs-material>=9.8.2",
+    "mkdocs-macros-plugin>=1.0",
 ]
