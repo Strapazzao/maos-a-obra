@@ -36,3 +36,5 @@ Preciso criar um modelo de regressão para prever o preço do imóvel para uma d
 Ao criar um dataframe de teste e de treinamento é sempre importante definir um conjunto fixo, pois com o tempo o algorítimo verá todo o conjunto de dados.
 
 O conjunto de teste precisa ser representativo, no exemplo do preço das casas, a renda média é importante, então o conjunto de testes deve conter uma proporção semelhante de informações do conjunto total
+
+O treinamento dos escaolanemtnos devem ser realizados apenas com os conjuntos de treinamento
